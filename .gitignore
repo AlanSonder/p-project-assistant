@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+logs/*.log
+
+__temp_gh_setup.py
+
+__temp_*.py
